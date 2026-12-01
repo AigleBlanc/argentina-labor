@@ -1,4 +1,5 @@
 # Raw and intermediate files: heavy files
+data/*
 data/raw/*
 data/intermediate/*
 data/clean/*.csv
@@ -9,3 +10,5 @@ __pycache__/
 .ipynb_checkpoints/
 *.pyc
 .DS_Store
+
+code/scratch-merge.ipynb
