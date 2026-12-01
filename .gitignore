@@ -1,0 +1,6 @@
+data/
+output/*.csv
+output/*.dta
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
